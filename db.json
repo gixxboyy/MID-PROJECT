@@ -1,0 +1,44 @@
+{
+  "profile": {
+    "name": "Geovani Waladow",
+    "title": "Business Man",
+    "bio": "Hardworking.",
+    "location": "Manado, Indonesia",
+    "email": "s22310696@student.unklab.ac.id",
+    "phone": "+62 896-1228-4661",
+    "socials": {
+      "github": "https://github.com/gixxboyy",
+      "linkedin": "https://linkedin.com/in/Geovani"
+    }
+  },
+  "experience": [
+    {
+      "id": 1,
+      "role": "Frontend Developer",
+      "company": "Startup ABC",
+      "range": "2023 - Present",
+      "desc": "Building React apps with Vite and Tailwind."
+    },
+    {
+      "id": 2,
+      "role": "Intern - Web",
+      "company": "Agency XYZ",
+      "range": "2022",
+      "desc": "Worked on corporate sites and small e-commerce."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Portfolio Site",
+      "summary": "A personal portfolio using React + Tailwind.",
+      "link": "#"
+    }
+  ],
+  "skills": [
+    "Cameraman",
+    "Vmix",
+    "Editor",
+    "Joki Motor"
+  ]
+}
